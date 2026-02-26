@@ -29,15 +29,23 @@
           </div>
         </a>
         <nav class="main-nav">
-          <a href="#direct-imports">Direct Import</a>
-          <a href="#financing">Financing</a>
-          <a href="#duty-free">Duty Free</a>
-          <a href="#inventory">Inventory</a>
-          <a href="#sell-with-us">Sell With Us</a>
-          <a href="#appointment">Appointments</a>
-          <a href="#duty-calculator">Duty Calculator</a>
-          <a href="#overseas-stock">Overseas Stock</a>
-          <a href="#blog">Blog</a>
+          <div class="nav-item nav-has-dropdown">
+            <button class="nav-link nav-dropdown-toggle" type="button">
+              Services
+              <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+              <a href="direct-imports.html">Direct Import</a>
+              <a href="financing.html">Financing</a>
+              <a href="duty-free.html">Duty Free</a>
+              <a href="duty-calculator.html">Duty Calculator</a>
+              <a href="overseas-stock.html">Overseas Stock</a>
+            </div>
+          </div>
+          <a href="index.html#inventory">Inventory</a>
+          <a href="sell-with-us.html">Sell With Us</a>
+          <a href="appointment.html">Appointments</a>
+          <a href="blog.html">Blog</a>
         </nav>
         <button class="nav-toggle" aria-label="Toggle navigation">
           <span></span><span></span><span></span>
@@ -56,7 +64,7 @@
             </p>
             <div class="hero-actions">
               <a href="#inventory" class="btn btn-primary">Browse Inventory</a>
-              <a href="#direct-imports" class="btn btn-outline">Start a Direct Import</a>
+              <a href="direct-imports.html" class="btn btn-outline">Start a Direct Import</a>
             </div>
             <div class="hero-meta">
               <span>Trusted import partner in Kenya</span>
@@ -74,158 +82,6 @@
                 <li>Flexible bank & in-house financing</li>
               </ul>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="direct-imports" class="section">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Direct Import Services</h2>
-            <p>
-              Skip the middlemen. We source, inspect and ship your vehicle directly from overseas
-              stockyards to Kenya.
-            </p>
-          </div>
-          <div class="grid grid-3">
-            <article class="card">
-              <h3>1. Vehicle Sourcing</h3>
-              <p>
-                Tell us your budget, preferred make, year and mileage. Our sourcing team scans
-                auctions in Japan, UK, UAE and more to find the best matches.
-              </p>
-            </article>
-            <article class="card">
-              <h3>2. Inspection & Purchase</h3>
-              <p>
-                Independent inspections, verified mileage and accident checks to ensure you only pay
-                for a clean, genuine unit.
-              </p>
-            </article>
-            <article class="card">
-              <h3>3. Shipping & Clearance</h3>
-              <p>
-                We manage shipping, marine insurance, port clearance and registration so your car
-                arrives ready to drive.
-              </p>
-            </article>
-          </div>
-          <div class="cta-panel">
-            <h3>Start Your Direct Import Request</h3>
-            <form class="inline-form" id="direct-import-form">
-              <input type="text" name="name" placeholder="Full name" required />
-              <input type="tel" name="phone" placeholder="Phone number (Kenya)" required />
-              <input type="email" name="email" placeholder="Email address" required />
-              <input type="text" name="vehicle" placeholder="Preferred vehicle (e.g. Toyota Fielder)" required />
-              <button type="submit" class="btn btn-primary">Request a Quote</button>
-            </form>
-            <p class="form-note">We’ll call you within one business day to discuss options.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="financing" class="section section-alt">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Financing Options</h2>
-            <p>
-              Partnering with top Kenyan banks and SACCOs to make your next car affordable and
-              hassle-free.
-            </p>
-          </div>
-          <div class="grid grid-3">
-            <article class="card">
-              <h3>Bank Finance</h3>
-              <p>
-                Up to 90% financing on selected units with flexible repayment periods, subject to
-                lender approval.
-              </p>
-            </article>
-            <article class="card">
-              <h3>SACCO & Microfinance</h3>
-              <p>
-                Tailored products for business owners, PSV, ride-hailing and fleet buyers.
-              </p>
-            </article>
-            <article class="card">
-              <h3>In-House Payment Plans</h3>
-              <p>
-                Structured payment plans on selected inventory for qualified customers with shorter
-                approval cycles.
-              </p>
-            </article>
-          </div>
-          <form class="stacked-form">
-            <h3>Pre-Qualify for Financing</h3>
-            <div class="form-grid">
-              <input type="text" placeholder="Full name" required />
-              <input type="tel" placeholder="Phone number" required />
-              <input type="email" placeholder="Email address" required />
-              <input type="number" placeholder="Approximate budget (KES)" required />
-              <select>
-                <option value="">Employment type</option>
-                <option>Employed</option>
-                <option>Self-employed / Business owner</option>
-                <option>PSV / Taxi / Ride-hailing</option>
-              </select>
-              <select>
-                <option value="">Preferred financing partner</option>
-                <option>Any bank</option>
-                <option>My SACCO</option>
-                <option>In-house plan</option>
-              </select>
-            </div>
-            <button type="submit" class="btn btn-primary">Submit Financing Request</button>
-          </form>
-        </div>
-      </section>
-
-      <section id="duty-free" class="section">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Duty Free & Special Categories</h2>
-            <p>
-              We guide you through eligibility, documentation and vehicle selection for duty-free
-              and tax-reduced categories recognised in Kenya.
-            </p>
-          </div>
-          <div class="grid grid-4 duty-grid">
-            <article class="card">
-              <h3>Persons with Disabilities (PWD)</h3>
-              <p>
-                Assistance with NCPWD registration, KRA approvals and sourcing accessible vehicles
-                that meet duty-free requirements.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Returning Residents</h3>
-              <p>
-                Support with proof-of-ownership, residency evidence and import timelines for
-                one-time duty-free vehicle benefits.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Diplomats & Missions</h3>
-              <p>
-                Coordination with MOFA, mission approvals and special plates for accredited
-                diplomats and consular staff.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Expatriates</h3>
-              <p>
-                Advisory on temporary imports, exemptions and compliant long-term ownership
-                structures in Kenya.
-              </p>
-            </article>
-          </div>
-          <div class="info-banner">
-            <h3>Unsure if You Qualify?</h3>
-            <p>
-              Share your situation and we’ll advise you on eligibility, required documents and
-              timelines before you commit.
-            </p>
-            <a href="#appointment" class="btn btn-outline">Talk to a Specialist</a>
           </div>
         </div>
       </section>
@@ -259,116 +115,6 @@
         </div>
       </section>
 
-      <section id="sell-with-us" class="section">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Looking to Sell Your Car?</h2>
-            <p>
-              Get a fair market valuation, professional photos and nationwide exposure when you sell
-              your car through Yohana Automotive.
-            </p>
-          </div>
-          <div class="grid grid-2">
-            <div>
-              <h3>Why Sell with Yohana Automotive</h3>
-              <ul class="bullet-list">
-                <li>Professional pricing based on live Kenyan market data.</li>
-                <li>Photography and listing on our website and partner platforms.</li>
-                <li>We handle viewings, negotiation and paperwork on your behalf.</li>
-              </ul>
-            </div>
-            <form class="stacked-form" id="sell-form">
-              <h3>Upload Your Details & Photos</h3>
-              <input type="text" name="name" placeholder="Full name" required />
-              <input type="tel" name="phone" placeholder="Phone number" required />
-              <input type="email" name="email" placeholder="Email address" required />
-              <input type="text" name="vehicle" placeholder="Vehicle (Make, Model, Year)" required />
-              <input type="number" name="mileage" placeholder="Mileage (km)" required />
-              <textarea
-                name="notes"
-                rows="3"
-                placeholder="Condition, service history, extras..."
-              ></textarea>
-              <label class="file-upload">
-                <span>Select vehicle photos (up to 10)</span>
-                <input type="file" name="photos" accept="image/*" multiple />
-              </label>
-              <p class="form-note">
-                Files are kept locally for now. Connect this form to your backend or CRM to store
-                uploads in production.
-              </p>
-              <button type="submit" class="btn btn-primary">Submit Vehicle Details</button>
-            </form>
-          </div>
-        </div>
-      </section>
-
-      <section id="appointment" class="section section-alt">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Schedule an Appointment</h2>
-            <p>Visit our showroom, schedule a virtual walkaround or book a call with our team.</p>
-          </div>
-          <form class="stacked-form" id="appointment-form">
-            <div class="form-grid">
-              <input type="text" name="name" placeholder="Full name" required />
-              <input type="tel" name="phone" placeholder="Phone number" required />
-              <input type="email" name="email" placeholder="Email address" required />
-              <select name="appointment-type" required>
-                <option value="">Appointment type</option>
-                <option>Showroom visit</option>
-                <option>Virtual video tour</option>
-                <option>Phone consultation</option>
-              </select>
-              <input type="date" name="date" required />
-              <input type="time" name="time" required />
-            </div>
-            <textarea
-              name="message"
-              rows="3"
-              placeholder="Which vehicle or service are you interested in?"
-            ></textarea>
-            <button type="submit" class="btn btn-primary">Confirm Appointment</button>
-          </form>
-        </div>
-      </section>
-
-      <section id="duty-calculator" class="section">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Import Duty Calculator (Kenya)</h2>
-            <p>
-              Estimate your landing cost before you commit. This section is designed to integrate
-              with the official calculator from <a href="https://calculator.co.ke" target="_blank" rel="noreferrer">calculator.co.ke</a>.
-            </p>
-          </div>
-          <div class="grid grid-2">
-            <form class="stacked-form" id="duty-form">
-              <h3>Basic Vehicle Details</h3>
-              <input type="number" id="duty-cif" placeholder="CIF value (USD)" required />
-              <input type="number" id="duty-engine" placeholder="Engine size (CC)" required />
-              <select id="duty-fuel" required>
-                <option value="">Fuel type</option>
-                <option>Petrol</option>
-                <option>Diesel</option>
-                <option>Hybrid</option>
-                <option>Electric</option>
-              </select>
-              <input type="number" id="duty-year" placeholder="Year of manufacture" required />
-              <button type="submit" class="btn btn-primary">Estimate Duties</button>
-              <p class="form-note">
-                For production, replace this estimation with a real-time API call to
-                calculator.co.ke once their API details are available.
-              </p>
-            </form>
-            <div class="duty-result" id="duty-result">
-              <h3>Estimated Taxes & Landed Cost</h3>
-              <p>Enter details and click "Estimate Duties" to view a breakdown.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section id="overseas-stock" class="section section-alt">
         <div class="container">
           <div class="section-heading">
@@ -383,58 +129,6 @@
         </div>
       </section>
 
-      <section id="blog" class="section">
-        <div class="container">
-          <div class="section-heading">
-            <h2>Reviews, Stories & Insights</h2>
-            <p>
-              Hear from our customers and learn more about importing, financing and owning cars in
-              Kenya.
-            </p>
-          </div>
-          <div class="grid grid-3 blog-grid">
-            <article class="card">
-              <h3>Customer Stories & Testimonials</h3>
-              <p>
-                Real experiences from Kenyans who have imported and bought vehicles through Yohana
-                Automotive.
-              </p>
-              <ul class="testimonial-list">
-                <li>
-                  “Smooth process from Mombasa port to Nairobi delivery. Transparent on all taxes.” –
-                  Brian, Nairobi
-                </li>
-                <li>
-                  “They handled my duty-free application as a returning resident and kept me updated
-                  throughout.” – Carol, Kiambu
-                </li>
-              </ul>
-            </article>
-            <article class="card">
-              <h3>Video Walkthroughs</h3>
-              <p>
-                Embed your YouTube reviews, vehicle tours and educational content here to help
-                buyers make confident decisions.
-              </p>
-              <div class="video-placeholder">
-                <span>Video content placeholder</span>
-              </div>
-            </article>
-            <article class="card">
-              <h3>Articles & Guides</h3>
-              <p>
-                Short articles on topics like “Importing from Japan vs UK”, “Understanding KRA
-                Duties” and “How to Choose a Family SUV”.
-              </p>
-              <ul class="bullet-list">
-                <li>How to budget for your first import.</li>
-                <li>Checklist before buying a used car in Kenya.</li>
-                <li>Understanding logbook transfer and TIMS.</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer class="site-footer">
@@ -452,7 +146,7 @@
         <div>
           <h4>Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="#inventory">Inventory</a></li>
+            <li><a href="inventory.html">Inventory</a></li>
             <li><a href="#sell-with-us">Sell with Us</a></li>
             <li><a href="#duty-free">Duty Free</a></li>
             <li><a href="#blog">Blog</a></li>

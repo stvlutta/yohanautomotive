@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sell With Us | Yohana Automotive</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html#top" class="branding">
+          <div class="logo-placeholder">
+            <img
+              src="assets/yohana-automotive-logo.png"
+              alt="Yohana Automotive logo"
+              class="logo-image"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Yohana Automotive</span>
+            <span class="brand-tagline">Kenya's Trusted Car Import & Dealership Partner</span>
+          </div>
+        </a>
+        <nav class="main-nav">
+          <div class="nav-item nav-has-dropdown">
+            <button class="nav-link nav-dropdown-toggle" type="button">
+              Services
+              <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+              <a href="direct-imports.html">Direct Import</a>
+              <a href="financing.html">Financing</a>
+              <a href="duty-free.html">Duty Free</a>
+              <a href="duty-calculator.html">Duty Calculator</a>
+              <a href="overseas-stock.html">Overseas Stock</a>
+            </div>
+          </div>
+          <a href="index.html#inventory">Inventory</a>
+          <a href="sell-with-us.html">Sell With Us</a>
+          <a href="appointment.html">Appointments</a>
+          <a href="blog.html">Blog</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Sell Your Car With Confidence.</h1>
+            <p>
+              Get a fair market valuation, professional photos and nationwide exposure when you sell
+              your car through Yohana Automotive.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sell-with-us" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Why Sell with Yohana Automotive</h2>
+            <p>
+              We combine local market knowledge with a premium presentation to move your car quickly
+              and safely.
+            </p>
+          </div>
+          <div class="grid grid-2">
+            <div>
+              <h3>What You Get</h3>
+              <ul class="bullet-list">
+                <li>Professional pricing based on live Kenyan market data.</li>
+                <li>Photography and listing on our website and partner platforms.</li>
+                <li>We handle viewings, negotiation and paperwork on your behalf.</li>
+              </ul>
+            </div>
+            <form class="stacked-form" id="sell-form">
+              <h3>Upload Your Details & Photos</h3>
+              <input type="text" name="name" placeholder="Full name" required />
+              <input type="tel" name="phone" placeholder="Phone number" required />
+              <input type="email" name="email" placeholder="Email address" required />
+              <input type="text" name="vehicle" placeholder="Vehicle (Make, Model, Year)" required />
+              <input type="number" name="mileage" placeholder="Mileage (km)" required />
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="Condition, service history, extras..."
+              ></textarea>
+              <label class="file-upload">
+                <span>Select vehicle photos (up to 10)</span>
+                <input type="file" name="photos" accept="image/*" multiple />
+              </label>
+              <p class="form-note">
+                Files are kept locally for now. Connect this form to your backend or CRM to store
+                uploads in production.
+              </p>
+              <button type="submit" class="btn btn-primary">Submit Vehicle Details</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Yohana Automotive</h3>
+          <p>Direct imports, duty-free advisory, financing and quality pre-owned vehicles in Kenya.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Nairobi, Kenya</p>
+          <p>Phone: +254 XXX XXX XXX</p>
+          <p>Email: info@yohanautomotive.co.ke</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#inventory">Inventory</a></li>
+            <li><a href="sell-with-us.html">Sell with Us</a></li>
+            <li><a href="duty-free.html">Duty Free</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© <span id="year"></span> Yohana Automotive. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

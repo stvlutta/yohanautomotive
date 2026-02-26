@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory | Yohana Automotive</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html#top" class="branding">
+          <div class="logo-placeholder">
+            <img
+              src="assets/yohana-automotive-logo.png"
+              alt="Yohana Automotive logo"
+              class="logo-image"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Yohana Automotive</span>
+            <span class="brand-tagline">Kenya's Trusted Car Import & Dealership Partner</span>
+          </div>
+        </a>
+        <nav class="main-nav">
+          <div class="nav-item nav-has-dropdown">
+            <button class="nav-link nav-dropdown-toggle" type="button">
+              Services
+              <span class="nav-caret">▾</span>
+            </button>
+            <div class="nav-dropdown">
+              <a href="direct-imports.html">Direct Import</a>
+              <a href="financing.html">Financing</a>
+              <a href="duty-free.html">Duty Free</a>
+              <a href="duty-calculator.html">Duty Calculator</a>
+              <a href="overseas-stock.html">Overseas Stock</a>
+            </div>
+          </div>
+          <a href="index.html#inventory">Inventory</a>
+          <a href="sell-with-us.html">Sell With Us</a>
+          <a href="appointment.html">Appointments</a>
+          <a href="blog.html">Blog</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="background-image: linear-gradient(to bottom, rgba(2,6,23,.7), rgba(2,6,23,.9)), url('assets/hero-premium-cars.png');">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Explore Our Current Inventory.</h1>
+            <p>
+              Handpicked, inspected vehicles ready for purchase in Kenya. Filter by body type and
+              budget, then book a viewing or request more details.
+            </p>
+            <div class="hero-actions">
+              <a href="#inventory" class="btn btn-primary">View Available Units</a>
+              <a href="index.html#direct-imports" class="btn btn-outline">Looking to Import?</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="hero-card">
+              <h2>Certified & Transparent</h2>
+              <p>All units are verified with documentation, genuine mileage and detailed photos.</p>
+              <ul>
+                <li>Financing available on select vehicles</li>
+                <li>Nationwide delivery from Nairobi & Mombasa</li>
+                <li>Support for duty-free categories where applicable</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="inventory" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Current Inventory</h2>
+            <p>
+              Curated, ready-to-drive vehicles available in Kenya. All units are inspected and
+              verified before listing.
+            </p>
+          </div>
+          <div class="inventory-filters">
+            <select id="inventory-filter-type">
+              <option value="all">All body types</option>
+              <option value="suv">SUV</option>
+              <option value="sedan">Sedan</option>
+              <option value="hatchback">Hatchback</option>
+              <option value="pickup">Pickup</option>
+            </select>
+            <select id="inventory-filter-budget">
+              <option value="all">Any budget</option>
+              <option value="under2m">Under KES 2M</option>
+              <option value="2to4m">KES 2M – 4M</option>
+              <option value="above4m">Above KES 4M</option>
+            </select>
+          </div>
+          <div class="grid grid-3" id="inventory-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Yohana Automotive</h3>
+          <p>Direct imports, duty-free advisory, financing and quality pre-owned vehicles in Kenya.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Nairobi, Kenya</p>
+          <p>Phone: +254 XXX XXX XXX</p>
+          <p>Email: info@yohanautomotive.co.ke</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#inventory">Inventory</a></li>
+            <li><a href="sell-with-us.html">Sell with Us</a></li>
+            <li><a href="duty-free.html">Duty Free</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© <span id="year"></span> Yohana Automotive. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
